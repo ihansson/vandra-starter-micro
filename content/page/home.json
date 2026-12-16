@@ -1,0 +1,127 @@
+{
+  "_createdAt": "2026-12-16T20:08:22.045Z",
+  "_id": "home",
+  "_type": "page",
+  "action": {
+    "href": "/visit",
+    "label": "Plan your visit"
+  },
+  "description": "Tidelight is a free festival of light around Port Arden harbour, on 11, 12 and 13 March 2027, from 6pm to 11pm.",
+  "eyebrow": "11–13 March 2027 · Port Arden harbour · Free",
+  "heading": "Three nights of light on the water.",
+  "image": {
+    "_ref": "01ma07gqq8ghsgeh6900ndchcz"
+  },
+  "intro": "Six new works by artists and makers from the coast, along a two kilometre walk around the harbour. No tickets, no queues, just turn up after dark.",
+  "sections": [
+    {
+      "_key": "k1",
+      "_type": "cards",
+      "cards": [
+        {
+          "_key": "k2",
+          "image": {
+            "_ref": "01ma07gqqewberb8q8e7gjnw9r"
+          },
+          "label": "North Quay",
+          "text": "Three rings of light, twelve metres high, that brighten and fade with the tide tables of the harbour.",
+          "title": "Tidal Arch"
+        },
+        {
+          "_key": "k3",
+          "image": {
+            "_ref": "01ma07gqqh4nnyjkrs2ar3419x"
+          },
+          "label": "Castle Bank",
+          "text": "Four thousand lanterns on the slope below the castle, each one made in a school workshop this winter.",
+          "title": "Lantern Field"
+        },
+        {
+          "_key": "k4",
+          "image": {
+            "_ref": "01ma07gqqknb7b4h1j0k3qkyvw"
+          },
+          "label": "Over the harbour · 8pm and 10pm",
+          "text": "A flock of three hundred drones moving as starlings do. Twelve minutes, twice a night.",
+          "title": "Murmuration"
+        },
+        {
+          "_key": "k5",
+          "image": {
+            "_ref": "01ma07gqqn4p2p0vr034ej3j4g"
+          },
+          "label": "Warehouse Row",
+          "text": "The old warehouse fronts, painted in light by four artists who grew up within sight of them.",
+          "title": "Harbour Wall"
+        },
+        {
+          "_key": "k6",
+          "image": {
+            "_ref": "01ma07gqqp50c4yf979agvptsr"
+          },
+          "label": "East Dock",
+          "text": "Glass spheres on the water that glow when someone on the pontoon speaks to them.",
+          "title": "The Listening Buoys"
+        },
+        {
+          "_key": "k7",
+          "image": {
+            "_ref": "01ma07gqqr3gf9p10zsx4p9w7j"
+          },
+          "label": "Fish Market Square",
+          "text": "Food, hot drinks and local makers, under strings of bulbs, until 11pm every night.",
+          "title": "Night Market"
+        }
+      ],
+      "heading": "Six works, one walk",
+      "intro": "The route starts at North Quay and ends at the Night Market. Most people take about an hour and a half."
+    },
+    {
+      "_key": "k8",
+      "_type": "text",
+      "body": [
+        {
+          "_key": "7667f3b7b417",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1c8a9cba319b",
+              "_type": "span",
+              "marks": [],
+              "text": "Tidelight began in 2019 as a single lantern procession along the sea wall. Since then it has grown into three nights that bring the whole harbour together: fishermen, schools, artists and the people who come to see what they have made."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "22962b9f3c95",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "fcc8a0def520",
+              "_type": "span",
+              "marks": [],
+              "text": "Everything is outdoors and free to visit. The route is step free from end to end, and every work can be seen from the path."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "heading": "A festival you walk through"
+    },
+    {
+      "_key": "k9",
+      "_type": "callout",
+      "action": {
+        "href": "/programme",
+        "label": "See the programme"
+      },
+      "heading": "Murmuration flies at 8pm and 10pm",
+      "text": "The drone show lasts twelve minutes and is best seen from the sea wall or the East Dock pontoon."
+    }
+  ],
+  "slug": "home",
+  "title": "Home"
+}

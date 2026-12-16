@@ -1,0 +1,62 @@
+---
+import '@fontsource-variable/bricolage-grotesque'
+import '../styles/site.css'
+import Button from '../components/Button.astro'
+import Preview from '../components/Preview.astro'
+import { clean, getSettings, pagePath, preview } from '../lib/vandra'
+
+interface Props {
+  title?: string
+  description?: string | null
+}
+
+const settings = await getSettings()
+const siteTitle = settings?.title ?? 'My site'
+const { title, description } = Astro.props
+const metaDescription = description ?? settings?.description
+
+// The accent colour from Settings, and a text colour that reads on it.
+// A draft can hold a half-typed colour, so anything but #rrggbb falls back.
+const chosen = clean(settings?.accent)
+const accent = chosen && /^#[0-9a-f]{6}$/i.test(chosen) ? chosen : '#ff6a3d'
+const [r, g, b] = [1, 3, 5].map((i) => Number.parseInt(accent.slice(i, i + 2), 16) / 255)
+const onAccent = 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.45 ? '#111318' : '#ffffff'
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{clean(title ? `${title} · ${siteTitle}` : siteTitle)}</title>
+    {metaDescription && <meta name="description" content={clean(metaDescription)} />}
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style set:html={`:root { --accent: ${accent}; --on-accent: ${onAccent}; }`}></style>
+  </head>
+  <body>
+    {preview && <p class="preview-note">Preview: drafts are shown. The built site shows published content only.</p>}
+    {preview && <Preview />}
+    <nav class="site-nav" aria-label="Main">
+      <div class="wrap nav-inner">
+        <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"></span>{siteTitle}</a>
+        <div class="nav-links">
+          {settings?.navigation?.map((page) => (
+            <a href={pagePath(page, settings.homepage._id)} aria-current={Astro.url.pathname === pagePath(page, settings.homepage._id) ? 'page' : undefined}>
+              {page.title}
+            </a>
+          ))}
+          {settings?.action && <Button action={settings.action} />}
+        </div>
+      </div>
+    </nav>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"></span>{siteTitle}</a>
+        {settings?.footer && <p>{settings.footer}</p>}
+      </div>
+    </footer>
+  </body>
+</html>

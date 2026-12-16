@@ -1,0 +1,34 @@
+---
+import { cssFrame, imageFrame, styleText } from '@vandra/client/image'
+import { clean, type Image } from '../lib/vandra'
+
+/**
+ * An image cut to the shape the design wants, keeping the crop and focus point
+ * set for this use in the Studio. This static site has no image service, so CSS
+ * does the cutting; with one, pass the frame to its adapter instead (see the
+ * @vandra/client README).
+ */
+interface Props {
+  image: Image
+  width: number
+  height: number
+  class?: string
+  eager?: boolean
+}
+
+const { image, width, height, class: className, eager } = Astro.props
+const frame = imageFrame({ ...image, url: clean(image.url) }, { width, height })
+const { box, image: cut } = cssFrame(frame)
+---
+
+<div class:list={['picture', className]} style={styleText(box)}>
+  <img
+    src={clean(image.url)}
+    alt={image.alt ?? ''}
+    width={frame.width}
+    height={frame.height}
+    style={styleText(cut)}
+    loading={eager ? 'eager' : 'lazy'}
+    decoding="async"
+  />
+</div>

@@ -1,0 +1,30 @@
+{
+  "_createdAt": "2026-12-16T20:08:22.067Z",
+  "_id": "settings",
+  "_type": "settings",
+  "accent": "#ff6a3d",
+  "action": {
+    "href": "/visit",
+    "label": "Plan your visit"
+  },
+  "description": "A free festival of light around Port Arden harbour, 11 to 13 March 2027.",
+  "footer": "Tidelight is a made-up festival, written as an example for the Vandra micro site starter.",
+  "homepage": {
+    "_ref": "home"
+  },
+  "navigation": [
+    {
+      "_key": "kx",
+      "_ref": "programme"
+    },
+    {
+      "_key": "ky",
+      "_ref": "visit"
+    },
+    {
+      "_key": "kz",
+      "_ref": "about"
+    }
+  ],
+  "title": "Tidelight"
+}

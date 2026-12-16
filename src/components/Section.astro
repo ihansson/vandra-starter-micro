@@ -1,0 +1,77 @@
+---
+import type { Section } from '../lib/vandra'
+import { richText } from '../lib/rich-text'
+import Button from './Button.astro'
+import Picture from './Picture.astro'
+
+/** One band of a page. Each kind of section in schema.ts has its own branch here. */
+interface Props {
+  section: Section
+}
+
+const { section } = Astro.props
+---
+
+{section._type === 'text' && (
+  <section class="band text">
+    <div class="wrap split">
+      {section.heading ? <h2>{section.heading}</h2> : <span />}
+      <div class="prose" set:html={richText(section.body)} />
+    </div>
+  </section>
+)}
+
+{section._type === 'cards' && (
+  <section class="band">
+    <div class="wrap">
+      {(section.heading || section.intro) && (
+        <div class="band-head">
+          {section.heading && <h2>{section.heading}</h2>}
+          {section.intro && <p>{section.intro}</p>}
+        </div>
+      )}
+      <ul class="cards" role="list">
+        {section.cards.map((card) => (
+          <li class="card">
+            {card.image && <Picture image={card.image} width={800} height={560} />}
+            <div class="card-text">
+              {card.label && <p class="label">{card.label}</p>}
+              <h3>{card.title}</h3>
+              {card.text && <p>{card.text}</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+{section._type === 'questions' && (
+  <section class="band">
+    <div class="wrap split">
+      {section.heading ? <h2>{section.heading}</h2> : <span />}
+      <div class="questions">
+        {section.questions.map((item) => (
+          <details>
+            <summary>{item.question}</summary>
+            <div class="prose" set:html={richText(item.answer)} />
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
+{section._type === 'callout' && (
+  <section class="band">
+    <div class="wrap">
+      <div class="callout">
+        <div>
+          <h2>{section.heading}</h2>
+          {section.text && <p>{section.text}</p>}
+        </div>
+        {section.action && <Button action={section.action} variant="ghost" />}
+      </div>
+    </div>
+  </section>
+)}

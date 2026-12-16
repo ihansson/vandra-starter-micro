@@ -1,0 +1,279 @@
+{
+  "_createdAt": "2026-12-16T20:08:22.063Z",
+  "_id": "visit",
+  "_type": "page",
+  "action": {
+    "href": "/programme",
+    "label": "See the programme"
+  },
+  "description": "How to get to Tidelight in Port Arden, access on the route, and answers to common questions.",
+  "eyebrow": "Getting here and getting around",
+  "heading": "Plan your visit",
+  "image": {
+    "_ref": "01ma07gqqvy5wqq6v57fdjk498"
+  },
+  "intro": "Port Arden is small and the harbour is busy on festival nights. Leave the car at home if you can.",
+  "sections": [
+    {
+      "_key": "kj",
+      "_type": "text",
+      "body": [
+        {
+          "_key": "cac9d0a5e6a7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "fa724c2e8c89",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "By ferry."
+            },
+            {
+              "_key": "f0deb298a5f9",
+              "_type": "span",
+              "marks": [],
+              "text": " The Saltmarsh ferry runs every twenty minutes until midnight on festival nights and docks at North Quay, where the route begins."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "4821e3a3af32",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d4d370f2fd3f",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "By train."
+            },
+            {
+              "_key": "81c7a338cc67",
+              "_type": "span",
+              "marks": [],
+              "text": " Port Arden station is a ten minute walk from the harbour. Extra late trains run on all three nights."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "729e021eb4c3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8a8401acb830",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "By bus."
+            },
+            {
+              "_key": "3e1832739786",
+              "_type": "span",
+              "marks": [],
+              "text": " The 14 and 22 stop at Harbour Street. Both run until 11:45pm."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a197ab312b64",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c989bcf5df23",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "By car."
+            },
+            {
+              "_key": "c31cc52709ab",
+              "_type": "span",
+              "marks": [],
+              "text": " The town centre is closed to traffic from 5pm. Park and ride runs from the Leisure Centre, every ten minutes."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "heading": "Getting here"
+    },
+    {
+      "_key": "kk",
+      "_type": "text",
+      "body": [
+        {
+          "_key": "89d626c85044",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6bce335bc8ef",
+              "_type": "span",
+              "marks": [],
+              "text": "The route is two kilometres long, step free and lit throughout. There are benches at every work, toilets at North Quay, the boathouse and Fish Market Square, and first aid at the boathouse."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "61aa96f43e00",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9446552b39b3",
+              "_type": "span",
+              "marks": [],
+              "text": "Thursday from 6pm to 7pm is a quieter hour, with lower sound and fewer people, for anyone who would find the busier times hard."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b1991b61439b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a5e77bacd3b7",
+              "_type": "span",
+              "marks": [],
+              "text": "Assistance dogs are welcome. Other dogs are welcome too, but the drone show can unsettle them."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "heading": "On the route"
+    },
+    {
+      "_key": "kl",
+      "_type": "questions",
+      "heading": "Questions",
+      "questions": [
+        {
+          "_key": "km",
+          "answer": [
+            {
+              "_key": "a1b7e5cd91f6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "23300ea6c365",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "No. Tidelight is free and there is nothing to book. The artist talks are first come, first served."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "question": "Do I need a ticket?"
+        },
+        {
+          "_key": "kn",
+          "answer": [
+            {
+              "_key": "615b06a794ec",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4d11de0a9e62",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The festival goes ahead in light rain. If the wind is too strong for the drones, Murmuration is cancelled and we say so on this site by 5pm."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "question": "What if it rains?"
+        },
+        {
+          "_key": "ko",
+          "answer": [
+            {
+              "_key": "daa6f55f03f5",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "eb5fc91ca6fe",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Yes. The Lantern Field was made by children from eleven local schools, and the route is pushchair friendly."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "question": "Is it suitable for children?"
+        },
+        {
+          "_key": "kp",
+          "answer": [
+            {
+              "_key": "456890c9c02f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "c6b8e6b7a73c",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Of course. Tripods are fine everywhere except the pontoons. Please do not fly your own drone: the harbour airspace is closed on festival nights."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "question": "Can I take photographs?"
+        },
+        {
+          "_key": "kq",
+          "answer": [
+            {
+              "_key": "d744eebc37a3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "1a93f907722f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The Night Market in Fish Market Square has hot food and drinks until 11pm, and the cafés on Harbour Street stay open late."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "question": "Where can I eat?"
+        }
+      ]
+    }
+  ],
+  "slug": "visit",
+  "title": "Visit"
+}

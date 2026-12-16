@@ -1,0 +1,83 @@
+{
+  "_createdAt": "2026-12-16T20:08:22.065Z",
+  "_id": "about",
+  "_type": "page",
+  "description": "Who makes Tidelight, and how to take part as a volunteer, a maker or a sponsor.",
+  "eyebrow": "Since 2019",
+  "heading": "Made by the harbour, for the harbour",
+  "intro": "Tidelight is run by the Port Arden Harbour Trust, a charity that looks after the quays, with a small team and two hundred volunteers.",
+  "sections": [
+    {
+      "_key": "kr",
+      "_type": "text",
+      "body": [
+        {
+          "_key": "340f18d93d0d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1ee45bce93b3",
+              "_type": "span",
+              "marks": [],
+              "text": "Every autumn we invite artists who live or work along this coast to propose a work for the harbour. A panel of residents, fishermen and artists chooses six, and the trust commissions them."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "2472ce6bff18",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "699f65194b52",
+              "_type": "span",
+              "marks": [],
+              "text": "The rest of the festival is made by volunteers: the lanterns, the stewarding, the market and the clearing up. In 2026 more than thirty thousand people came over the three nights."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "heading": "How it is made"
+    },
+    {
+      "_key": "ks",
+      "_type": "cards",
+      "cards": [
+        {
+          "_key": "kt",
+          "label": "February and March",
+          "text": "Help build the Lantern Field, guide visitors or run the information tent. Shifts are three hours long.",
+          "title": "Volunteer"
+        },
+        {
+          "_key": "ku",
+          "label": "Open in September",
+          "text": "Artists and makers living on the coast can propose a work for 2028. The brief opens in September.",
+          "title": "Propose a work"
+        },
+        {
+          "_key": "kv",
+          "label": "Any time",
+          "text": "Tidelight is paid for by the trust, local businesses and the people who give on the night.",
+          "title": "Support the festival"
+        }
+      ],
+      "heading": "Take part"
+    },
+    {
+      "_key": "kw",
+      "_type": "callout",
+      "action": {
+        "href": "mailto:hello@tidelight.example",
+        "label": "Email the team"
+      },
+      "heading": "Get in touch",
+      "text": "Write to the festival team. We answer every message within a week."
+    }
+  ],
+  "slug": "about",
+  "title": "About"
+}

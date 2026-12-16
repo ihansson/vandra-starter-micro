@@ -1,0 +1,167 @@
+{
+  "_createdAt": "2026-12-16T20:08:22.058Z",
+  "_id": "programme",
+  "_type": "page",
+  "description": "What is on at Tidelight 2027, where to find it and when the drone show flies.",
+  "eyebrow": "Thursday to Saturday, 6pm to 11pm",
+  "heading": "The programme",
+  "intro": "All six works are lit every night. The drone show and the talks happen at set times.",
+  "sections": [
+    {
+      "_key": "ka",
+      "_type": "text",
+      "body": [
+        {
+          "_key": "097a948e7edf",
+          "_type": "table",
+          "rows": [
+            {
+              "_key": "192290090e47",
+              "cells": [
+                "Time",
+                "What",
+                "Where"
+              ]
+            },
+            {
+              "_key": "a3cf92a75b34",
+              "cells": [
+                "6pm",
+                "The route opens and the works are lit",
+                "Around the harbour"
+              ]
+            },
+            {
+              "_key": "abc59d3c4290",
+              "cells": [
+                "7pm",
+                "Artist talk, 20 minutes",
+                "Harbour Trust boathouse"
+              ]
+            },
+            {
+              "_key": "405bd713158c",
+              "cells": [
+                "8pm",
+                "Murmuration, first flight",
+                "Over the harbour"
+              ]
+            },
+            {
+              "_key": "c2396242c0a2",
+              "cells": [
+                "9pm",
+                "Lantern Field walk with the makers",
+                "Castle Bank steps"
+              ]
+            },
+            {
+              "_key": "6a4eef92a1f2",
+              "cells": [
+                "10pm",
+                "Murmuration, second flight",
+                "Over the harbour"
+              ]
+            },
+            {
+              "_key": "7ce4b8caf90f",
+              "cells": [
+                "11pm",
+                "The route closes",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "_key": "158fd6d765f0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "616212c9ded7",
+              "_type": "span",
+              "marks": [],
+              "text": "The talks are free and do not need booking. The boathouse holds sixty people, so come a few minutes early."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "heading": "Each night"
+    },
+    {
+      "_key": "kb",
+      "_type": "cards",
+      "cards": [
+        {
+          "_key": "kc",
+          "image": {
+            "_ref": "01ma07gqqewberb8q8e7gjnw9r"
+          },
+          "label": "North Quay",
+          "text": "Three rings of light, twelve metres high, that brighten and fade with the tide tables of the harbour.",
+          "title": "Tidal Arch"
+        },
+        {
+          "_key": "kd",
+          "image": {
+            "_ref": "01ma07gqqh4nnyjkrs2ar3419x"
+          },
+          "label": "Castle Bank",
+          "text": "Four thousand lanterns on the slope below the castle, each one made in a school workshop this winter.",
+          "title": "Lantern Field"
+        },
+        {
+          "_key": "ke",
+          "image": {
+            "_ref": "01ma07gqqknb7b4h1j0k3qkyvw"
+          },
+          "label": "Over the harbour · 8pm and 10pm",
+          "text": "A flock of three hundred drones moving as starlings do. Twelve minutes, twice a night.",
+          "title": "Murmuration"
+        },
+        {
+          "_key": "kf",
+          "image": {
+            "_ref": "01ma07gqqn4p2p0vr034ej3j4g"
+          },
+          "label": "Warehouse Row",
+          "text": "The old warehouse fronts, painted in light by four artists who grew up within sight of them.",
+          "title": "Harbour Wall"
+        },
+        {
+          "_key": "kg",
+          "image": {
+            "_ref": "01ma07gqqp50c4yf979agvptsr"
+          },
+          "label": "East Dock",
+          "text": "Glass spheres on the water that glow when someone on the pontoon speaks to them.",
+          "title": "The Listening Buoys"
+        },
+        {
+          "_key": "kh",
+          "image": {
+            "_ref": "01ma07gqqr3gf9p10zsx4p9w7j"
+          },
+          "label": "Fish Market Square",
+          "text": "Food, hot drinks and local makers, under strings of bulbs, until 11pm every night.",
+          "title": "Night Market"
+        }
+      ],
+      "heading": "The works"
+    },
+    {
+      "_key": "ki",
+      "_type": "callout",
+      "action": {
+        "href": "/visit",
+        "label": "Plan your visit"
+      },
+      "heading": "Something you cannot see on this page?",
+      "text": "Access notes, toilets and the quieter hours are on the visit page."
+    }
+  ],
+  "slug": "programme",
+  "title": "Programme"
+}

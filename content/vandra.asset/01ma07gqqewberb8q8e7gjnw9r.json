@@ -1,0 +1,12 @@
+{
+  "_createdAt": "2026-12-16T20:08:21.998Z",
+  "_id": "01ma07gqqewberb8q8e7gjnw9r",
+  "_type": "vandra.asset",
+  "alt": "Three nested arches of orange light, reflected in still water.",
+  "filename": "arch.jpg",
+  "hash": "sha256:429c8f1598cc0e1e1064d353b41dff1b9be1516b5023cccd9791323ed627472e",
+  "height": 1000,
+  "mimeType": "image/jpeg",
+  "size": 92440,
+  "width": 1600
+}

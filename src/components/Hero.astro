@@ -1,0 +1,26 @@
+---
+import type { Page } from '../lib/vandra'
+import Button from './Button.astro'
+import Picture from './Picture.astro'
+
+/** The top of a page: eyebrow, heading, intro, button and picture. */
+interface Props {
+  page: Page
+}
+
+const { page } = Astro.props
+---
+
+<header class="hero">
+  <div class="wrap hero-text">
+    {page.eyebrow && <p class="eyebrow">{page.eyebrow}</p>}
+    <h1>{page.heading || page.title}</h1>
+    {page.intro && <p class="lead">{page.intro}</p>}
+    {page.action && <Button action={page.action} />}
+  </div>
+  {page.image && (
+    <div class="wrap">
+      <Picture image={page.image} width={1600} height={800} class="hero-picture" eager />
+    </div>
+  )}
+</header>

@@ -1,0 +1,19 @@
+---
+import Hero from '../components/Hero.astro'
+import Section from '../components/Section.astro'
+import Base from '../layouts/Base.astro'
+import { getPageBySlug, getPageSlugs } from '../lib/vandra'
+
+// "/<slug>" for every page except the homepage, and in preview for the homepage too.
+export async function getStaticPaths() {
+  return (await getPageSlugs()).map((slug) => ({ params: { slug } }))
+}
+
+const page = await getPageBySlug(Astro.params.slug)
+if (!page) return Astro.redirect('/404')
+---
+
+<Base title={page.title} description={page.description}>
+  <Hero page={page} />
+  {page.sections?.map((section) => <Section section={section} />)}
+</Base>

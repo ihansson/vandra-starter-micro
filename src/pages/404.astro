@@ -1,0 +1,15 @@
+---
+import Button from '../components/Button.astro'
+import Base from '../layouts/Base.astro'
+---
+
+<Base title="Page not found">
+  <header class="hero">
+    <div class="wrap hero-text">
+      <p class="eyebrow">404</p>
+      <h1>This page is not here.</h1>
+      <p class="lead">It may have moved, or the address may have a typo.</p>
+      <Button action={{ label: 'Go to the home page', href: '/' }} />
+    </div>
+  </header>
+</Base>

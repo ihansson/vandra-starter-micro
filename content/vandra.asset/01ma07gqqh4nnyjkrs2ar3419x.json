@@ -1,0 +1,12 @@
+{
+  "_createdAt": "2026-12-16T20:08:22.001Z",
+  "_id": "01ma07gqqh4nnyjkrs2ar3419x",
+  "_type": "vandra.asset",
+  "alt": "Thousands of small warm lanterns covering a slope above the water.",
+  "filename": "lanterns.jpg",
+  "hash": "sha256:90b362ace4b3fa542cc37a2e9153bf303b917a42476fbd164cf0e73f8e54b204",
+  "height": 1000,
+  "mimeType": "image/jpeg",
+  "size": 136365,
+  "width": 1600
+}

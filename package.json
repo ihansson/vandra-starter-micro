@@ -1,0 +1,36 @@
+{
+  "name": "vandra-starter-micro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A micro site starter for Vandra: a few pages for a launch, an event or a campaign, kept as files in the repository and built as a static site.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "vandra check && astro build",
+    "preview": "astro preview",
+    "studio": "vandra dev",
+    "check": "vandra check",
+    "publish": "vandra publish",
+    "typecheck": "astro sync && tsc --noEmit",
+    "seed": "node scripts/seed.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.2.0",
+    "@portabletext/to-html": "^6.0.0",
+    "@vandra/assets-fs": "link:../vandra-cms/packages/assets-fs",
+    "@vandra/client": "link:../vandra-cms/packages/client",
+    "@vandra/fields": "link:../vandra-cms/packages/fields",
+    "@vandra/preview": "link:../vandra-cms/packages/preview",
+    "@vandra/store-fs": "link:../vandra-cms/packages/store-fs",
+    "astro": "^7.5.1",
+    "vandra": "link:../vandra-cms/packages/vandra"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@vandra/studio": "link:../vandra-cms/packages/studio",
+    "typescript": "^5.9.3"
+  }
+}
