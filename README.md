@@ -13,7 +13,13 @@ It comes with an example site for Tidelight, a made-up festival of light, so you
 
 ## Start
 
-Vandra is not on npm yet, so this starter uses the packages of a local checkout of the Vandra repository, which must sit beside it in the same folder (`../vandra-cms`), built with `pnpm build`. Once Vandra is published, the `link:` lines in `package.json` become ordinary versions. You need Node 22.13 or later and pnpm.
+Vandra is not on npm yet, so this starter uses the packages of a local checkout of the [Vandra repository](https://github.com/ihansson/vandra), which must sit beside it in the same folder (`../vandra-cms`), built with `pnpm build`. Once Vandra is published, the `link:` lines in `package.json` become ordinary versions. You need Node 22.13 or later and pnpm.
+
+```sh
+# once, in the folder that holds this starter
+git clone https://github.com/ihansson/vandra vandra-cms
+(cd vandra-cms && pnpm install && pnpm build)
+```
 
 ```sh
 pnpm install
