@@ -1,4 +1,4 @@
-import { createClient, stegaClean } from '@vandra/client'
+import { createClient, stegaClean } from '@vandracms/client'
 import config from '../../vandra.config.ts'
 
 /**

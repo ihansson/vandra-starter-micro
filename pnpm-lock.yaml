@@ -14,19 +14,19 @@ importers:
       '@portabletext/to-html':
         specifier: ^6.0.0
         version: 6.0.0
-      '@vandra/assets-fs':
+      '@vandracms/assets-fs':
         specifier: link:../vandra-cms/packages/assets-fs
         version: link:../vandra-cms/packages/assets-fs
-      '@vandra/client':
+      '@vandracms/client':
         specifier: link:../vandra-cms/packages/client
         version: link:../vandra-cms/packages/client
-      '@vandra/fields':
+      '@vandracms/fields':
         specifier: link:../vandra-cms/packages/fields
         version: link:../vandra-cms/packages/fields
-      '@vandra/preview':
+      '@vandracms/preview':
         specifier: link:../vandra-cms/packages/preview
         version: link:../vandra-cms/packages/preview
-      '@vandra/store-fs':
+      '@vandracms/store-fs':
         specifier: link:../vandra-cms/packages/store-fs
         version: link:../vandra-cms/packages/store-fs
       astro:
@@ -39,7 +39,7 @@ importers:
       '@types/node':
         specifier: ^24.0.0
         version: 24.19.5
-      '@vandra/studio':
+      '@vandracms/studio':
         specifier: link:../vandra-cms/packages/studio
         version: link:../vandra-cms/packages/studio
       typescript:

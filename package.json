@@ -20,17 +20,17 @@
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.2.0",
     "@portabletext/to-html": "^6.0.0",
-    "@vandra/assets-fs": "link:../vandra-cms/packages/assets-fs",
-    "@vandra/client": "link:../vandra-cms/packages/client",
-    "@vandra/fields": "link:../vandra-cms/packages/fields",
-    "@vandra/preview": "link:../vandra-cms/packages/preview",
-    "@vandra/store-fs": "link:../vandra-cms/packages/store-fs",
+    "@vandracms/assets-fs": "link:../vandra-cms/packages/assets-fs",
+    "@vandracms/client": "link:../vandra-cms/packages/client",
+    "@vandracms/fields": "link:../vandra-cms/packages/fields",
+    "@vandracms/preview": "link:../vandra-cms/packages/preview",
+    "@vandracms/store-fs": "link:../vandra-cms/packages/store-fs",
     "astro": "^7.5.1",
     "vandra": "link:../vandra-cms/packages/vandra"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
-    "@vandra/studio": "link:../vandra-cms/packages/studio",
+    "@vandracms/studio": "link:../vandra-cms/packages/studio",
     "typescript": "^5.9.3"
   }
 }

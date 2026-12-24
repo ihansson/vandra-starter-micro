@@ -7,7 +7,7 @@
 // Studio before you run it. To start your own site instead, edit the pages in the Studio
 // and delete what you do not need, or delete content/ and public/media/ and write your own.
 import { existsSync, readdirSync, readFileSync, rmSync } from 'node:fs'
-import { createClient } from '@vandra/client'
+import { createClient } from '@vandracms/client'
 import config from '../vandra.config.ts'
 import { art } from './art.ts'
 

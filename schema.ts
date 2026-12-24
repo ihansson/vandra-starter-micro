@@ -1,4 +1,4 @@
-import { colour, url } from '@vandra/fields/schema'
+import { colour, url } from '@vandracms/fields/schema'
 import { defineSchema, defineType, f, markdownBlocks } from 'vandra'
 
 /**

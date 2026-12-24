@@ -1,5 +1,5 @@
 import { escapeHTML, type PortableTextComponents, toHTML } from '@portabletext/to-html'
-import { stegaClean } from '@vandra/client'
+import { stegaClean } from '@vandracms/client'
 
 // How rich text's custom blocks are shown. Text, lists and headings need nothing here.
 const cells = (tag: string, row?: { cells?: string[] }) =>

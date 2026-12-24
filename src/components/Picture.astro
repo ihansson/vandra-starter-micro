@@ -1,12 +1,12 @@
 ---
-import { cssFrame, imageFrame, styleText } from '@vandra/client/image'
+import { cssFrame, imageFrame, styleText } from '@vandracms/client/image'
 import { clean, type Image } from '../lib/vandra'
 
 /**
  * An image cut to the shape the design wants, keeping the crop and focus point
  * set for this use in the Studio. This static site has no image service, so CSS
  * does the cutting; with one, pass the frame to its adapter instead (see the
- * @vandra/client README).
+ * @vandracms/client README).
  */
 interface Props {
   image: Image
